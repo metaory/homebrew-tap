@@ -1,8 +1,8 @@
 class WhichkeyMac < Formula
   desc "Show the keyboard shortcuts on this Mac"
   homepage "https://github.com/metaory/whichkey-mac"
-  url "https://github.com/metaory/whichkey-mac/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "aac6de2835fc2281824cabba48eaf0cbd302accd64421ca90a16bbed63825546"
+  url "https://github.com/metaory/whichkey-mac/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "dc9531747070ff44cfe1557b8098cec06a837fa5761210948267c1ae4b59e4ff"
   license "MIT"
   head "https://github.com/metaory/whichkey-mac.git", branch: "master"
 
